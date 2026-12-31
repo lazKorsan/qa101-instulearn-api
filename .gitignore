@@ -26,6 +26,12 @@ Config.ts
 
 DS_store
 
+src/runners/CucumberRunner.js
+
+src/runners/VanillaRunner.js
+
+
+
 
 
 
